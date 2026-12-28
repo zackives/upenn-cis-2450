@@ -30,5 +30,6 @@ def load_spotify_data(limit: int = 1000) -> Optional[pl.DataFrame]:
     df = pl.read_csv(data_path)
     if 'popularity' in df.columns:
         df = df.with_columns(pl.col('popularity').cast(pl.Int64))
-    df = df.sort('popularity', descending=True)
+    # Many songs share a popularity. Break ties too, so everyone gets the same rows in the same order.
+    df = df.sort(['popularity', 'track_id', 'track_genre'], descending=[True, False, False], maintain_order=True)
     return df.head(limit) if limit is not None else df

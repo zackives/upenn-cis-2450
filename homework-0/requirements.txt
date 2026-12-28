@@ -1,6 +1,6 @@
 numpy
 pandas
-polars
+polars==1.39.3
 matplotlib
 dash
 dash-core-components

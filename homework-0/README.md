@@ -12,7 +12,7 @@ Please go to your Terminal app and try running:
 python --version
 ```
 
-If it works and returns a version starting with `3.13` (e.g., `3.13.5`), you are great!  If not, please read on...
+If it works and returns a version starting with `3.14` (e.g., `3.14.2`), you are great!  If not, please read on...
 
 ### Mac OS X
 
@@ -27,7 +27,7 @@ If you haven't installed Homebrew yet, you can do so like this:
 Then:
 
 ```sh
-brew install python@3.13
+brew install python@3.14
 brew install git
 ```
 
@@ -36,7 +36,7 @@ brew install git
 Run:
 
 ```powershell
-winget install Python.Python.3.13
+winget install Python.Python.3.14
 winget install Git.Git
 ```
 
@@ -49,8 +49,8 @@ Here we will use the *deadsnakes* Python repository.
 ```
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt update
-sudo apt install python3.13
-sudo apt install python3.13-venv
+sudo apt install python3.14
+sudo apt install python3.14-venv
 sudo apt install git
 ```
 
@@ -74,7 +74,7 @@ cd upenn-cis-2450/homework-0
 Create a virtual environment:
 
 ```sh
-python3.13 -m venv .venv
+python3.14 -m venv .venv
 ```
 
 Activate the virtual environment:
@@ -101,10 +101,10 @@ Click on **Clone Git Repository...**. Enter `https://github.com/zackives/upenn-c
 
 ![Screenshot](images/screenshot.png)
 * Open [dashboard.py](dashboard.py)
-* Click on the bottom status bar of the VS Code window, where you see "3.13.5 .venv" (it might read slightly differently on your setup).
+* Click on the bottom status bar of the VS Code window, where you see "3.14.2 .venv" (it might read slightly differently on your setup).
 * Click on "Create Virtual Environment..."
   - Click on "Venv (Creates a .venv virtual environment in the workspace")
-  - Select one of the options that reads "Python 3.13.5" (or 3.13.something)
+  - Select one of the options that reads "Python 3.14.2" (or 3.14.something)
   - Make sure there is a check by `homework-0/requirements.txt` or `requirements.txt`.
 
 Once you select everything, Python should create a *virtual environment* and install the libraries specified for HW0.  This will take a while so please be patient!

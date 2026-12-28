@@ -1,0 +1,12 @@
+numpy
+pandas
+polars
+matplotlib
+dash
+dash-core-components
+dash-html-components
+dash-table
+plotly[express]
+penngrader-client
+pyarrow
+kagglehub

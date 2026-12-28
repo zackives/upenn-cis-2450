@@ -1,6 +1,6 @@
 # Homework 0: Getting Started
 
-### Deadline: 2 weeks into the semester
+### Deadline: Tuesday, February 2, 2027, 11:59pm ET
 
 For this basic setup, you'll configure Python, an IDE, and get started with dashboarding and the Polars toolkit!
 

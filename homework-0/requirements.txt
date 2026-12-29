@@ -9,4 +9,4 @@ dash-table
 plotly[express]
 penngrader-client
 pyarrow
-kagglehub
+requests

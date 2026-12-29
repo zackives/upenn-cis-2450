@@ -109,9 +109,15 @@ Click on **Clone Git Repository...**. Enter `https://github.com/zackives/upenn-c
 
 Once you select everything, Python should create a *virtual environment* and install the libraries specified for HW0.  This will take a while so please be patient!
 
+## About the Data
+
+The first time you run the notebook or the dashboard, it downloads two files from [IMDb](https://data.imdb.com/non-commercial-datasets) (about 240 MB), keeps the movies and shows with at least 5,000 votes, and saves them in `data/titles.parquet`. Later runs reuse that small file. IMDb updates its files every day, so your numbers may differ slightly from a classmate's.
+
+IMDb provides this data for personal and non-commercial use only. Please don't post copies of it.
+
 ## Running
 
-Let's look at some Spotify data!  Now you should be able to find the "Run" icon (it looks like a play button) and click the dropdown right next to it:
+Let's look at some movie and TV data from IMDb!  Now you should be able to find the "Run" icon (it looks like a play button) and click the dropdown right next to it:
 
 ![Run-dropdown](images/run-menu-in-context.png)
 
@@ -128,13 +134,15 @@ Ctrl-click (or Cmd-click on Mac) to open the browser to the dashboard.  Or, open
 
 ## An Issue to Fix
 
-If you run the `dashboard.py` application, you'll find that there is a **bug**. Namely, the songs look OK but if we try to select an artist, we'll often see multiple artists put on the same line, like `24kGoldn;ian dior`. We need to fix this.
+If you run the `dashboard.py` application, you'll find that there is a **bug**. Namely, the titles look OK, but the genre list has entries like `Action,Crime,Drama`. If you select `Drama`, you only see the titles whose *one and only* genre is Drama, so most dramas are silently missing. We need to fix this.
 
-Fortunately, a function called `transform_data` takes the Spotify source data and makes changes to the table. We can intercept this point to make our modifications.
+Fortunately, a function called `transform_data` takes the IMDb source data and makes changes to the table. We can intercept this point to make our modifications.
 
 To fix this, you should go to **interactive mode** with a Notebook.  Open [homework-0-notebook.ipynb](homework-0-notebook.ipynb) and follow the instructions. Once your code passes the tests, you can update the dashboard source files with content you have vetted with the interactive notebook.
 
-If you save your changes to `transformations.py` after this and refresh your browser -- you should now be able to select individual artists (and there shouldn't be any pairs of artists with semicolons)!
+If you save your changes to `transformations.py` after this and refresh your browser -- you should now be able to select individual genres (and there shouldn't be any lists of genres with commas)!
+
+Finally, answer the three short questions at the end of the notebook.
 
 ## Submission
 

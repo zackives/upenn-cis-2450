@@ -1,9 +1,9 @@
 """
 Module for data transformations using Polars.
 
-We need to take the "artists" column, which may contain multiple
-artists in a single string (e.g., "Artist1, Artist2"), and split it
-into multiple rows, each with a single artist.
+We need to take the "genres" column, which may contain multiple
+genres in a single string (e.g., "Action,Crime,Drama"), and split it
+into multiple rows, each with a single genre.
 
 """
 
@@ -13,7 +13,7 @@ def transform_data(df: pl.DataFrame) -> pl.DataFrame:
     """Apply a series of transformations to the input DataFrame.
 
     Transformations should include:
-    - Splitting any "compound" artists column into multiple rows (if applicable)
+    - Splitting any "compound" genres column into multiple rows (if applicable)
 
     Args:
         df (pl.DataFrame): Input Polars DataFrame.
@@ -23,16 +23,16 @@ def transform_data(df: pl.DataFrame) -> pl.DataFrame:
     """
 
     # TODO: Uncomment & implement the required transformations. You should
-    # call str.split() with the appropriate delimiter between artists.
-    # This code will take the "artists" column, split the string into
-    # multiple artists, and put the list into artists2.
+    # call str.split() with the appropriate delimiter between genres.
+    # This code will take the "genres" column, split the string into
+    # multiple genres, and put the list into genres2.
     #
-    # Then we "explode" artists2 (creating one row per artist), drop
-    # the original artists column, and rename artists2 back to artists.
+    # Then we "explode" genres2 (creating one row per genre), drop
+    # the original genres column, and rename genres2 back to genres.
     ########
 
     # df = df.with_columns(
-    #         pl.col("artists").str.split("** fill in here **").alias("artists2")
-    #     ).explode("artists2").drop("artists").rename({"artists2": "artists"})
+    #         pl.col("genres").str.split("** fill in here **").alias("genres2")
+    #     ).explode("genres2").drop("genres").rename({"genres2": "genres"})
 
     return df
